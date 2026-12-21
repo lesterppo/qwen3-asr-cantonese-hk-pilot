@@ -1,0 +1,19 @@
+# weights / checkpoints / GGUF — distributed via Hugging Face, not git
+*.safetensors
+*.gguf
+ckpt/
+checkpoints/
+gguf/
+*.bin
+# transfer chunks and session state
+chunks/
+*.chunk
+registry*.json*
+host_state.json
+status*.json
+*.log
+__pycache__/
+# secrets
+.env
+*token*
+*secret*
