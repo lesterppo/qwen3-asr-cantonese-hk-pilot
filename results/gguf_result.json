@@ -1,0 +1,265 @@
+{
+ "commit": "336d4593b161582f2783fda26c5c381f1ec10533",
+ "files": {
+  "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf": {
+   "size": 484222336,
+   "sha256": "bd07ef95e99578267e1e7b9817d3e7285eb07ac0ba9b08fd571dbdcf67c33ca6",
+   "chunks": [
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part00",
+     "sha256": "82c7889fd58f335183f954b3c98dcceb3e36e9a4dd9ff1e164d895e469f4ce49",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part01",
+     "sha256": "0aa1d74013e3c4cb2a8b470582300b41fc0eb6cd8f8c9bb0f87883707443c877",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part02",
+     "sha256": "55bad4ce348a7550881df646eff1425831b8d20c9eb66f0bc26cafbd6f154546",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part03",
+     "sha256": "c3801d1faa739e42b1392511f09f8562748fdcfad854114c88f307b7ba8c3656",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part04",
+     "sha256": "245ed5352d66f3b291771e787a8dc735bc58ee721b8dfa81a6a5d55a039b64dd",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part05",
+     "sha256": "680f00e5810402d230280c18ad471d71f5d0068b1da6e526ff29a2773e162bb5",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part06",
+     "sha256": "fc809f321b8b1f13c8e7648bf082cbbabca8b85ff9beb43e5c63419ad98d650a",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf.part07",
+     "sha256": "feb981c3ef5655c927cf6c428244446ad4db252d01caab39f404ff05be404b98",
+     "size": 14460288
+    }
+   ]
+  },
+  "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf": {
+   "size": 622735744,
+   "sha256": "285fd1e99d56ae17f1be81dd6a87ef9958312766b4a63b163eddb0a53a182adc",
+   "chunks": [
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part00",
+     "sha256": "1c07593c2979295c2b28f0112da8372b264a0cc757a0220c331aec214e7d00bb",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part01",
+     "sha256": "ac9228fc1ffa82dd7c4dcef258fc6093b245d40fd032a16cadf9d9a5a1feb8fd",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part02",
+     "sha256": "0279eed8663a84b5d4a9bd9bda05006f5d38640008a775a43515b4ca1f689c07",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part03",
+     "sha256": "ff40ee579470e37837f3b9a994fb508f562b83816180cbdbd87554b43393470e",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part04",
+     "sha256": "d46991e3321d2e129a28c121b1620293284cc0c38841696f465fd0a00bd7cee2",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part05",
+     "sha256": "f78361c5f34a45ff0558cddc1912cf99e82a6648ede9b886ee0b93261f032c79",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part06",
+     "sha256": "0ce7d904a27cfd6bd3a1e6263b979bdc17b1ff52f84edde6f2a3fb856f4300fc",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part07",
+     "sha256": "493cd43b2699a89e161ec5caeffecceef5a2bebfc33cce2af581f0db26b165fb",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part08",
+     "sha256": "70c1bd2dc37c546db49ac02b662ecd58f83637421c4189c93856aa7660f2a35e",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf.part09",
+     "sha256": "5ec3aa4f648c35329634b90e29d36bd336819d8db82ec722de4c1209c0f91991",
+     "size": 18755968
+    }
+   ]
+  },
+  "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf": {
+   "size": 804755840,
+   "sha256": "20e88c8176d4ff7493d4aef0e957de616e66bc53651edd2ea85fa48f9a96557b",
+   "chunks": [
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part00",
+     "sha256": "68ce22589678fb9b68170a3c57833b691fc75d75be0046a8d9f3ed061e3384d0",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part01",
+     "sha256": "c37c2d5cee5e1f93dadd1bfca11eb2f5bef3249fc6b881d0240ca06f57731fe0",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part02",
+     "sha256": "e293748f1ac59086d22638e288bc01b9d130cad61624e7e75f014f360607f512",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part03",
+     "sha256": "52d6f85db03f67a2e4e714b5db6c6a44a0c2c2787cb41f2e2365218889348c62",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part04",
+     "sha256": "f1bdae4dbea9df939798866e7adde4d5a97049c6ce52b5a8b3939aa531635487",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part05",
+     "sha256": "fc1517ca0d1dd3bf920e995e100bf562f5f449043188bb11899faaed4b2b8a09",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part06",
+     "sha256": "be63ef191c2836ae160c42ac1d002d89f202455418de18419ea7058c5a09c408",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part07",
+     "sha256": "b9f9726ca2d0b16418cc9646263b4b1f885cd811d8475ab0e58bb2ba869e400b",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part08",
+     "sha256": "1d79d532651442d2afe77dc6d9a0de691554ec857ca40a25ac710db19504af73",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part09",
+     "sha256": "614a38b98bccd187fc4b91aab3dbc6269843cfb7e3cab39c74a1212d7497dc27",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part10",
+     "sha256": "8d67d789a17fa73cd631be0e35647fd16247c532464a2f32f88f35108b3da17d",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf.part11",
+     "sha256": "ffc6e06d0ef442e643aec28b486d1289898e4fd87c7d529846f54ca81a6fc9a1",
+     "size": 66558336
+    }
+   ]
+  },
+  "Qwen3-ASR-0.6B-Cantonese-HK-pilot.mmproj-Q8_0.gguf": {
+   "size": 214392928,
+   "sha256": "4b2408385256e827e4dbd54f080cd6570e094bea87cd6f392d32c6f2699503d3",
+   "chunks": [
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.mmproj-Q8_0.gguf.part00",
+     "sha256": "665b951b7a6ce666d00e556f45c1272a51b037fba237ff824a6cbfd3d0f3da32",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.mmproj-Q8_0.gguf.part01",
+     "sha256": "d4011476727745fbace9eba7808459eaf4f3b5c28ef0fa5446a5aa1266b750c0",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.mmproj-Q8_0.gguf.part02",
+     "sha256": "f27163cb209fdbe8c06b29c5b76c40f078596d10fcd73f1dd0293394cab8a298",
+     "size": 67108864
+    },
+    {
+     "name": "Qwen3-ASR-0.6B-Cantonese-HK-pilot.mmproj-Q8_0.gguf.part03",
+     "sha256": "eab0fdee3bf462dcbb89693ac9ecf43f6823c2161a9b405b083e555e32d1c7e0",
+     "size": 13066336
+    }
+   ]
+  }
+ },
+ "verify": {
+  "Q6_K": [
+   {
+    "id": "raw/cv_02946.wav",
+    "ref": "聽講渾水最鍾意J葉太，同埋post佢啲J圖",
+    "raw": "聽講雲水最鍾意J炎太同埋pose佢啲J圖",
+    "hyp": "聽講雲水最鍾意J炎太同埋pose佢啲J圖"
+   },
+   {
+    "id": "raw/cv_05507.wav",
+    "ref": "喺GitHub上提交網站問題",
+    "raw": "喺結合上提交網站問題",
+    "hyp": "喺結合上提交網站問題"
+   },
+   {
+    "id": "raw/cv_10135.wav",
+    "ref": "如果最壞也不是太壞的話，go！",
+    "raw": "如果最壞也不是太壞的話,高",
+    "hyp": "如果最壞也不是太壞的話,高"
+   },
+   {
+    "id": "raw/cv_10185.wav",
+    "ref": "行得未啊？等我打埋呢個email先啦",
+    "raw": "行得未呀?等我打埋呢個email先啦",
+    "hyp": "行得未呀?等我打埋呢個email先啦"
+   },
+   {
+    "id": "raw/cv_05498.wav",
+    "ref": "我哋亦喺度製作緊一套稱為Deep Speech嘅開放源碼語音識別引擎",
+    "raw": "我哋喺度製作緊一套稱為DipSpeech嘅開放源碼語音識別引擎",
+    "hyp": "我哋喺度製作緊一套稱為DipSpeech嘅開放源碼語音識別引擎"
+   }
+  ],
+  "Q8_0": [
+   {
+    "id": "raw/cv_02946.wav",
+    "ref": "聽講渾水最鍾意J葉太，同埋post佢啲J圖",
+    "raw": "聽講雲水最鍾意J炎太同埋pose佢啲J圖",
+    "hyp": "聽講雲水最鍾意J炎太同埋pose佢啲J圖"
+   },
+   {
+    "id": "raw/cv_05507.wav",
+    "ref": "喺GitHub上提交網站問題",
+    "raw": "喺結合上提交網站問題",
+    "hyp": "喺結合上提交網站問題"
+   },
+   {
+    "id": "raw/cv_10135.wav",
+    "ref": "如果最壞也不是太壞的話，go！",
+    "raw": "如果最壞也不是太壞的話,高",
+    "hyp": "如果最壞也不是太壞的話,高"
+   },
+   {
+    "id": "raw/cv_10185.wav",
+    "ref": "行得未啊？等我打埋呢個email先啦",
+    "raw": "行得未呀?等我打埋呢個email先啦",
+    "hyp": "行得未呀?等我打埋呢個email先啦"
+   },
+   {
+    "id": "raw/cv_05498.wav",
+    "ref": "我哋亦喺度製作緊一套稱為Deep Speech嘅開放源碼語音識別引擎",
+    "raw": "我哋喺度製作緊一套稱爲DipSpeech嘅開放源碼語音識別引擎",
+    "hyp": "我哋喺度製作緊一套稱爲DipSpeech嘅開放源碼語音識別引擎"
+   }
+  ]
+ }
+}
