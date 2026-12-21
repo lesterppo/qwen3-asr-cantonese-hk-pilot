@@ -1,0 +1,1132 @@
+{
+  "tag": "post_colloquial",
+  "n": 160,
+  "cer": 0.08707709373266778,
+  "codeswitch_n": 20,
+  "codeswitch_cer": 0.18994413407821228,
+  "simplified_marker_clips": 0,
+  "eval_wall_s": 82.7348861694336,
+  "norm": "NFKC, strip whitespace+punctuation, no OpenCC, pooled (same as v1)",
+  "pairs": [
+    {
+      "ref": "聽講渾水最鍾意J葉太,同埋post佢啲J圖",
+      "hyp": "聽講雲水最鍾意J炎太同埋pose佢啲J圖",
+      "cer": 0.15,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.58
+    },
+    {
+      "ref": "喺GitHub上提交網站問題",
+      "hyp": "喺結合上提交網站問題",
+      "cer": 0.42857142857142855,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.936
+    },
+    {
+      "ref": "如果最壞也不是太壞的話,go!",
+      "hyp": "如果最壞也不是太壞的話,高",
+      "cer": 0.15384615384615385,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.04
+    },
+    {
+      "ref": "行得未啊?等我打埋呢個email先啦",
+      "hyp": "行得未呀?等我打埋呢個email先啦",
+      "cer": 0.058823529411764705,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.6880625
+    },
+    {
+      "ref": "我哋亦喺度製作緊一套稱為Deep Speech嘅開放源碼語音識別引擎",
+      "hyp": "我哋喺度製作緊一套稱為DipSpeech嘅開放源碼語音識別引擎",
+      "cer": 0.09090909090909091,
+      "source": "commonvoice16.1_mirror",
+      "sec": 7.656
+    },
+    {
+      "ref": "一係tag畀朋友",
+      "hyp": "一係踢起朋友",
+      "cer": 0.5,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.2760625
+    },
+    {
+      "ref": "呢個model個髻扎到好似雀巢噉",
+      "hyp": "呢個mode,個計咋到好似雀巢噉",
+      "cer": 0.1875,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.376
+    },
+    {
+      "ref": "其實從作曲作詞嚟睇啲Kpop真係好流唔知點解啲人會咁鍾意聽",
+      "hyp": "其實從作曲作詞嚟睇,啲K-pop真係好流,唔知點解啲人會咁鍾意聽",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 7.4520625
+    },
+    {
+      "ref": "又好chok噉⠀⠀",
+      "hyp": "又好嘈噉",
+      "cer": 0.5714285714285714,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.2640625
+    },
+    {
+      "ref": "阿媽教落肚Dum作動唔好游",
+      "hyp": "阿媽教落肚噉作動唔好游",
+      "cer": 0.23076923076923078,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.1040625
+    },
+    {
+      "ref": "網上有人試過喺Windows上嘅Firefox都得",
+      "hyp": "網上有人試過喺Windows上嘅Firefox都得",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.376
+    },
+    {
+      "ref": "各位,我哋有排都唔使do",
+      "hyp": "各位,我哋有排都唔使do",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.78
+    },
+    {
+      "ref": "但weekend又想搵節目relax下",
+      "hyp": "但weekend又想搵節目release下",
+      "cer": 0.15789473684210525,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.2480625
+    },
+    {
+      "ref": "回收桶中包含無法進入Common Voice數據集嘅語音片段",
+      "hyp": "回收桶中包含無法進入Common Voice數據集嘅語音片段",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 7.1280625
+    },
+    {
+      "ref": "反而成日關照我有冇小師弟小師妹要搵Part Time",
+      "hyp": "反而成日關照我有冇小師弟小師妹要搵牌猜",
+      "cer": 0.32,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.616
+    },
+    {
+      "ref": "你hea我,我hea你,你又hea返我,噉為乜吖",
+      "hyp": "你喺我,我喺你,你又喺返我,噉為乜呀?",
+      "cer": 0.47619047619047616,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.5360625
+    },
+    {
+      "ref": "in都費事in",
+      "hyp": "煙都費事煙",
+      "cer": 0.5714285714285714,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.496
+    },
+    {
+      "ref": "個hea字廣東話有音無字,但係已經成為好常用嘅字",
+      "hyp": "個係字廣東話有陰無字,但係已經成為好常用嘅字",
+      "cer": 0.17391304347826086,
+      "source": "commonvoice16.1_mirror",
+      "sec": 7.6680625
+    },
+    {
+      "ref": "住hall有無限定一星期要住幾多日?",
+      "hyp": "住客有冇限訂一星期要住幾多日?",
+      "cer": 0.35294117647058826,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.056
+    },
+    {
+      "ref": "今朝有人send畀我睇",
+      "hyp": "今朝有人聲畀我睇",
+      "cer": 0.36363636363636365,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.2480625
+    },
+    {
+      "ref": "我一啲都唔知喎",
+      "hyp": "我一啲都唔知喎",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.6240625
+    },
+    {
+      "ref": "晏頓街",
+      "hyp": "晏頓街",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.9840625
+    },
+    {
+      "ref": "便變了人,",
+      "hyp": "便變了人,",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.52
+    },
+    {
+      "ref": "狗狗都要專出醫生版",
+      "hyp": "狗狗都要捐出醫生版",
+      "cer": 0.1111111111111111,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.78
+    },
+    {
+      "ref": "台灣小蕃茄",
+      "hyp": "台灣小返茄",
+      "cer": 0.2,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.976
+    },
+    {
+      "ref": "香港政策同大陸根本係兩件事",
+      "hyp": "香港政策同大陸根本係兩件事",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.3560625
+    },
+    {
+      "ref": "不露聲色",
+      "hyp": "不露聲息",
+      "cer": 0.25,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.856
+    },
+    {
+      "ref": "已經有逾百人受惠於你嘅貢獻",
+      "hyp": "已經有逾百人受惠於你嘅貢獻",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.6440625
+    },
+    {
+      "ref": "我都唔學倉頡",
+      "hyp": "我都唔學倉頡",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.3480625
+    },
+    {
+      "ref": "一句到尾,你放唔放手",
+      "hyp": "一句都未,你放唔放手",
+      "cer": 0.2222222222222222,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.936
+    },
+    {
+      "ref": "侍兒扶起嬌無力,始是新承恩澤時。",
+      "hyp": "事已付起驀無力,此是身成恩澤時。",
+      "cer": 0.5,
+      "source": "commonvoice16.1_mirror",
+      "sec": 9.72
+    },
+    {
+      "ref": "記得最多十四個中文字",
+      "hyp": "記得最多十四個中文字",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.7720625
+    },
+    {
+      "ref": "我家姐住喺香港仔香港仔中心",
+      "hyp": "我家姐住喺香港仔香港仔中心",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.056
+    },
+    {
+      "ref": "為乜嘢都打字呢",
+      "hyp": "為乜嘢都打字呢",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.7080625
+    },
+    {
+      "ref": "熄咗冷氣就開窗",
+      "hyp": "熄咗冷氣就開窗",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.0080625
+    },
+    {
+      "ref": "自從舅父出事後每夜都輾轉難眠",
+      "hyp": "自從舅父出事後,每夜都輾轉難眠",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.7040625
+    },
+    {
+      "ref": "有咩問題可以講出來,呢度大部分朋友用粵拼",
+      "hyp": "有咩問題可以講出嚟,呢度大部分朋友用粵拼",
+      "cer": 0.05263157894736842,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.86
+    },
+    {
+      "ref": "無問題,抖下先,我明",
+      "hyp": "冇問題,唞下先,我明",
+      "cer": 0.25,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.3560625
+    },
+    {
+      "ref": "好大機會,第啲人聽唔明",
+      "hyp": "好大機會,第啲人聽唔明",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.9680625
+    },
+    {
+      "ref": "七百萬",
+      "hyp": "七百萬",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.376
+    },
+    {
+      "ref": "我哋想同你講返聲對唔住",
+      "hyp": "我哋想同你講返聲對唔住",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.58
+    },
+    {
+      "ref": "你出身越矜貴,你就要越完美",
+      "hyp": "你出身越矜貴,你就要越完美",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 6.1920625
+    },
+    {
+      "ref": "學校教育除研究生,全部都冇",
+      "hyp": "學校教育除研究生全部都冇",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.86
+    },
+    {
+      "ref": "四千年來時時喫人的地方,",
+      "hyp": "四千年來時時喫人的地方",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.7616875
+    },
+    {
+      "ref": "一陣間發畀你",
+      "hyp": "一陣間發畀你",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.1680625
+    },
+    {
+      "ref": "頻頻放人飛機",
+      "hyp": "頻頻放人飛機",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.5560625
+    },
+    {
+      "ref": "而家我嚟咗香港都成年嘞",
+      "hyp": "而家我嚟咗香港都成年喇",
+      "cer": 0.09090909090909091,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.1840625
+    },
+    {
+      "ref": "聽日係假期,唔知道屯門嘅舊咖啡灣泳灘多唔多人?",
+      "hyp": "聽日係假期,唔知道屯門嘅舊咖啡灣泳灘多唔多人",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 6.696
+    },
+    {
+      "ref": "嗰個大嬸扮鬼扮馬好得意",
+      "hyp": "嗰個大嬸扮鬼扮馬好得意",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.7280625
+    },
+    {
+      "ref": "應該幾適合,慣咗會快過羅馬音",
+      "hyp": "應該幾適合,慣咗會快過羅馬吖",
+      "cer": 0.07692307692307693,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.58
+    },
+    {
+      "ref": "以同理心去感受他所感的",
+      "hyp": "以同你心去感受他所噉的",
+      "cer": 0.18181818181818182,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.5440625
+    },
+    {
+      "ref": "跟住就搵條仔玩下",
+      "hyp": "跟住就搵條仔玩下",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.42
+    },
+    {
+      "ref": "記得用返梘洗手,捽三十秒先至好沖水呀",
+      "hyp": "記得用返間洗手,捽三十秒先至好沖水呀",
+      "cer": 0.058823529411764705,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.9680625
+    },
+    {
+      "ref": "嘩,咁多呀?",
+      "hyp": "嘩,咁多啊?",
+      "cer": 0.25,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.6
+    },
+    {
+      "ref": "警方攻擊手無寸鐵的學生",
+      "hyp": "警方攻擊守無寸鐵的學生",
+      "cer": 0.09090909090909091,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.3440625
+    },
+    {
+      "ref": "個或然率仲低過零呀.",
+      "hyp": "個滑言率仲低過零呀",
+      "cer": 0.2222222222222222,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.816
+    },
+    {
+      "ref": "她期望兩地在此領域加強合作交流",
+      "hyp": "他期望兩地在此領域加強合作交流",
+      "cer": 0.06666666666666667,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.5440625
+    },
+    {
+      "ref": "唔想綁定任何人嘅電話",
+      "hyp": "唔想綁定任何人嘅電話",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.7360625
+    },
+    {
+      "ref": "雖然唔認同,不過我會捍衛你講嘢嘅自由",
+      "hyp": "雖然唔認同,不過我會捍衛你講嘢嘅自由",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.4
+    },
+    {
+      "ref": "全方位同美國爭",
+      "hyp": "全方位同美國爭",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.78
+    },
+    {
+      "ref": "錯就要認,打就要企定",
+      "hyp": "錯就要認打就要企定",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.576
+    },
+    {
+      "ref": "上星期去咗香港島嘅舂坎角泳灘游水。",
+      "hyp": "上星期去咗香港島嘅中坎角泳灘游水",
+      "cer": 0.0625,
+      "source": "commonvoice16.1_mirror",
+      "sec": 8.0880625
+    },
+    {
+      "ref": "有一日我收咗工",
+      "hyp": "有一日我收咗工",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.82125
+    },
+    {
+      "ref": "佢想點已經就哂佢",
+      "hyp": "佢想點已經就晒佢",
+      "cer": 0.125,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.0480625
+    },
+    {
+      "ref": "我冇批評你歧視,我只係話你口臭",
+      "hyp": "我冇批評你歧視,我只係話你口臭",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.32
+    },
+    {
+      "ref": "你唔係話去食飯呢?",
+      "hyp": "你唔係話去食飯呢",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.5640625
+    },
+    {
+      "ref": "居功自傲",
+      "hyp": "居功自傲",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.3840625
+    },
+    {
+      "ref": "喂!有冇搞錯啊你",
+      "hyp": "咪有冇搞錯啊你",
+      "cer": 0.14285714285714285,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.736
+    },
+    {
+      "ref": "唔好成人諗住搵人着數啦",
+      "hyp": "唔好成日諗住搵人着數啦",
+      "cer": 0.09090909090909091,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.022875
+    },
+    {
+      "ref": "你以為就得噉多?",
+      "hyp": "你以為就得咁多?",
+      "cer": 0.14285714285714285,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.14
+    },
+    {
+      "ref": "側側膊就唔多覺",
+      "hyp": "執執駁就唔多個",
+      "cer": 0.5714285714285714,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.5040625
+    },
+    {
+      "ref": "我發過一次去一個怪群,畀佢禁咗十日",
+      "hyp": "我發過一次去一個怪群,畀佢禁咗十日",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.8960625
+    },
+    {
+      "ref": "有熱朱古力你唔飲走去飲熱華田?你痴線㗎?",
+      "hyp": "有熱朱古力你唔飲走去飲熱滑田?你黐線㗎?",
+      "cer": 0.1111111111111111,
+      "source": "commonvoice16.1_mirror",
+      "sec": 6.3360625
+    },
+    {
+      "ref": "歧視呀?",
+      "hyp": "歧視呀",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.3760625
+    },
+    {
+      "ref": "麻煩大家留意下",
+      "hyp": "麻煩大家留意下",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.7281875
+    },
+    {
+      "ref": "邊間教會?",
+      "hyp": "邊間教會?",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.1960625
+    },
+    {
+      "ref": "學生話佢知相思灣路係喺清水灣,但係唔知有冇小巴經嗰度",
+      "hyp": "學生話佢知雙思灣路係喺清水灣,但係唔知有冇小巴經嗰度",
+      "cer": 0.04,
+      "source": "commonvoice16.1_mirror",
+      "sec": 8.856
+    },
+    {
+      "ref": "西宮南內多秋草,落葉滿階紅不掃。",
+      "hyp": "西宮南內多秋草,落葉滿街紅不數。",
+      "cer": 0.14285714285714285,
+      "source": "commonvoice16.1_mirror",
+      "sec": 7.38
+    },
+    {
+      "ref": "這就是大家在拜祭時常說旳報夢",
+      "hyp": "這就是大家在快閂時常說的暴龍",
+      "cer": 0.35714285714285715,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.4360625
+    },
+    {
+      "ref": "你收皮啦",
+      "hyp": "嗨,你收皮啦",
+      "cer": 0.25,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.52
+    },
+    {
+      "ref": "要求業主更正或按需要提出檢控的積壓個案",
+      "hyp": "要求業主跟進或按需要提出檢測的即刻個案",
+      "cer": 0.2631578947368421,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.76
+    },
+    {
+      "ref": "沖完涼記得扭乾條毛巾",
+      "hyp": "沖完涼記得扭乾條毛巾",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.5040625
+    },
+    {
+      "ref": "唔係下話,咁大隻字都睇得錯?",
+      "hyp": "唔係啊話,咁大隻字都睇得錯",
+      "cer": 0.08333333333333333,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.3840625
+    },
+    {
+      "ref": "仲爭啲好重要嘅嘢未砌好喎",
+      "hyp": "仲爭啲好重要嘅嘢未砌好喎",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 6.216
+    },
+    {
+      "ref": "得意忘形",
+      "hyp": "得意忘形",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.6640625
+    },
+    {
+      "ref": "你陣間幫我數住,一齊留下汗",
+      "hyp": "你陣間幫我掃住,一齊留下汗",
+      "cer": 0.08333333333333333,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.22
+    },
+    {
+      "ref": "你知唔知點去沙田安睦里嗰間缽仔糕",
+      "hyp": "你知唔知點去沙田安樂里嗰間缽仔糕",
+      "cer": 0.0625,
+      "source": "commonvoice16.1_mirror",
+      "sec": 6.1440625
+    },
+    {
+      "ref": "我哋聽日再打過啦",
+      "hyp": "我哋聽日再打過啦",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.1680625
+    },
+    {
+      "ref": "沉迷錯也非她的錯",
+      "hyp": "沉迷錯也非他的錯",
+      "cer": 0.125,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.4480625
+    },
+    {
+      "ref": "不得而知",
+      "hyp": "不得而知",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.06
+    },
+    {
+      "ref": "邊個會知道上環港中里邊間雲吞麵最好食",
+      "hyp": "邊個會知道上環港中里邊間雲吞麵最好食",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 6.9120625
+    },
+    {
+      "ref": "點解仲要鍾意佢",
+      "hyp": "點解仲要鍾意佢",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.5560625
+    },
+    {
+      "ref": "我覺得冇問題",
+      "hyp": "我覺得冇問題",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.5560625
+    },
+    {
+      "ref": "老頭子跨出門,",
+      "hyp": "老頭子跨出門",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.6640625
+    },
+    {
+      "ref": "軍階大細依次序係司令,軍,師,旅,團,營,連,排,工兵",
+      "hyp": "軍階大細依次最係司令、軍師、旅長、營長、排工兵",
+      "cer": 0.15789473684210525,
+      "source": "commonvoice16.1_mirror",
+      "sec": 8.5440625
+    },
+    {
+      "ref": "老師唔好留我堂",
+      "hyp": "老師唔好留我堂",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.88
+    },
+    {
+      "ref": "六條金魚",
+      "hyp": "六條金魚",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.2680625
+    },
+    {
+      "ref": "咪吹水啦!",
+      "hyp": "咪吹水啦",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.0240625
+    },
+    {
+      "ref": "一分錢一分貨",
+      "hyp": "一分錢一分貨",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.7080625
+    },
+    {
+      "ref": "邊有梗要落雨嘅啫?",
+      "hyp": "邊有梗要落雨嘅啫",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.9160625
+    },
+    {
+      "ref": "以為他們只懂打機、行街、買衣服",
+      "hyp": "以為他們只懂打機、行街、買衣服",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.616375
+    },
+    {
+      "ref": "如果個個都揸車去",
+      "hyp": "如果個個都揸車去",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.1760625
+    },
+    {
+      "ref": "幾百年後最人多講英語國家變成中國,最多人講華語國家變成美國",
+      "hyp": "幾百年後,最多人講,英語國家變成中國,最多人講華語國家變成美國",
+      "cer": 0.07142857142857142,
+      "source": "commonvoice16.1_mirror",
+      "sec": 8.1
+    },
+    {
+      "ref": "我覺得今晚要通頂",
+      "hyp": "我覺得今晚要通頂",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.6360625
+    },
+    {
+      "ref": "你哋聽唔清楚?",
+      "hyp": "你哋聽唔清楚?",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.5920625
+    },
+    {
+      "ref": "有時間可以講解下?",
+      "hyp": "有時間可以講解下",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.96
+    },
+    {
+      "ref": "結果我睡不著",
+      "hyp": "結果我睡不着",
+      "cer": 0.16666666666666666,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.856
+    },
+    {
+      "ref": "想起來也教人害怕。",
+      "hyp": "想起來也教人害怕",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.4280625
+    },
+    {
+      "ref": "離地",
+      "hyp": "離地",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.3760625
+    },
+    {
+      "ref": "蒸素粉果",
+      "hyp": "蒸餾粉果",
+      "cer": 0.25,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.8080625
+    },
+    {
+      "ref": "亦有啲冤枉路係已經有人行過嘅要告誡新手",
+      "hyp": "亦有啲冤枉路係已經有人行過嘅,要告解真首",
+      "cer": 0.15789473684210525,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.856
+    },
+    {
+      "ref": "喂,咁多位,你好似仲驚鬼過我噃",
+      "hyp": "喂咁多位,你好似仲驚鬼過我噃",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.5360625
+    },
+    {
+      "ref": "風雨不會沒了期",
+      "hyp": "風雨不會抹了旗",
+      "cer": 0.2857142857142857,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.856
+    },
+    {
+      "ref": "既然係咁麻煩",
+      "hyp": "既然係咁麻煩",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.3840625
+    },
+    {
+      "ref": "故此香港嘅人口除咗早期定居嘅新界圍村人,亦有好多係近代為咗避難而移民香港嘅人",
+      "hyp": "故此香港嘅人口除咗早期定居嘅新界維川人,亦有好多係近代為咗避難而移民香港嘅人",
+      "cer": 0.05405405405405406,
+      "source": "commonvoice16.1_mirror",
+      "sec": 8.82
+    },
+    {
+      "ref": "表姐放學去咗粉嶺維翰路公園打韆鞦",
+      "hyp": "表姐放學去咗粉嶺維漢路公園打韆鞦",
+      "cer": 0.0625,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.376
+    },
+    {
+      "ref": "快啲?口水講過",
+      "hyp": "快啲攞口水講過",
+      "cer": 0.16666666666666666,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.5040625
+    },
+    {
+      "ref": "我真係好想知你係點諗",
+      "hyp": "我真係好想知你係點諗",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.68
+    },
+    {
+      "ref": "戰勝自己缺點,繼續努力",
+      "hyp": "戰勝自己缺點繼續努力",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.0080625
+    },
+    {
+      "ref": "我鍾意你吖",
+      "hyp": "我鍾意你吖",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.7520625
+    },
+    {
+      "ref": "我便問他,「喫人的事,對麼?」",
+      "hyp": "我便問他,喫人的事,對麼?",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.3440625
+    },
+    {
+      "ref": "但個灰色捱唔到幾日就甩晒",
+      "hyp": "但個灰色捱唔到幾日就甩晒",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.9040625
+    },
+    {
+      "ref": "你呢個係安卓",
+      "hyp": "你呢個係安詳",
+      "cer": 0.16666666666666666,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.9880625
+    },
+    {
+      "ref": "你唔好睇佢斯斯文文,原來專食軟飯",
+      "hyp": "你唔好睇佢斯斯文文,原來專食軟飯",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.6880625
+    },
+    {
+      "ref": "有嘢留返拜山先講",
+      "hyp": "有嘢留返拜山先講",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.456
+    },
+    {
+      "ref": "夏日酸甜豬肉",
+      "hyp": "夏日酸甜豬肉",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.8080625
+    },
+    {
+      "ref": "細佬喺半山區波老道收養咗一隻流浪狗",
+      "hyp": "細佬喺半山區波路道收養咗一隻流浪狗",
+      "cer": 0.058823529411764705,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.4240625
+    },
+    {
+      "ref": "媽咪即刻攞起啲材料",
+      "hyp": "媽咪即刻攞起啲材料",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.9120625
+    },
+    {
+      "ref": "不帶走一片雲彩",
+      "hyp": "不帶走一片雲彩",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.9160625
+    },
+    {
+      "ref": "佢係我細佬個女朋友",
+      "hyp": "佢係我細佬個女朋友",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.7080625
+    },
+    {
+      "ref": "一步一步教你點安裝配置拼音方案,唔單只粵拼,所有漢語都得",
+      "hyp": "一步一步教你點安裝配置拼音方案,唔單止粵拼,所有漢語都得",
+      "cer": 0.038461538461538464,
+      "source": "commonvoice16.1_mirror",
+      "sec": 7.8480625
+    },
+    {
+      "ref": "咁小事就算啦",
+      "hyp": "咁小事就算啦",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.5440625
+    },
+    {
+      "ref": "母親想也知道;",
+      "hyp": "母親想也知道,",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.9880625
+    },
+    {
+      "ref": "個櫃空豂豂唔係幾好睇",
+      "hyp": "個櫃空嬲嬲唔係幾好睇",
+      "cer": 0.2,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.936
+    },
+    {
+      "ref": "梗係都可以",
+      "hyp": "梗係都可以",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.5640625
+    },
+    {
+      "ref": "加油呀",
+      "hyp": "加油呀",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.8080625
+    },
+    {
+      "ref": "忠誠勇毅黑幫契弟",
+      "hyp": "忠誠勇毅克邦契弟",
+      "cer": 0.25,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.44
+    },
+    {
+      "ref": "原來條女好麻煩",
+      "hyp": "原來條女好麻煩",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.3480625
+    },
+    {
+      "ref": "好喇今期嘅六合彩已經順利搞出",
+      "hyp": "好喇,今期嘅六合彩已經順利搞出",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.5840625
+    },
+    {
+      "ref": "一開始,我都無視佢,但佢又死咬唔放",
+      "hyp": "一開始我都無視佢,但佢又死咬唔放",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.32
+    },
+    {
+      "ref": "滿足咗我為人師表嘅熱情",
+      "hyp": "滿足咗我為人施表嘅熱情",
+      "cer": 0.09090909090909091,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.9840625
+    },
+    {
+      "ref": "第一步係要好好保護自己",
+      "hyp": "第一步係要好好保護自己",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.0240625
+    },
+    {
+      "ref": "表示睇唔明",
+      "hyp": "表示睇唔明",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.88
+    },
+    {
+      "ref": "台機我用咗一陣感覺好難用",
+      "hyp": "台機我用咗一陣感覺好難用",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.7960625
+    },
+    {
+      "ref": "可唔可以形容下",
+      "hyp": "可唔可以形容下",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.52
+    },
+    {
+      "ref": "佢為人絕無知醜",
+      "hyp": "佢為人絕無知醜",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.336
+    },
+    {
+      "ref": "中國哲學書電子化計畫呢個哲學書網站好似幾好",
+      "hyp": "中國哲學書電子化計劃,呢個哲學書網站好似幾好",
+      "cer": 0.047619047619047616,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.9760625
+    },
+    {
+      "ref": "你哋玩唔玩天國拯救?",
+      "hyp": "你哋玩唔玩天國拯救",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.1320625
+    },
+    {
+      "ref": "打爛沙盤問到篤",
+      "hyp": "打爛沙盆問到篤",
+      "cer": 0.14285714285714285,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.6
+    },
+    {
+      "ref": "你個腦係咪坐住咗啊?",
+      "hyp": "你嘅腦係咪坐住咗呀?",
+      "cer": 0.2222222222222222,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.14
+    },
+    {
+      "ref": "即係被騰訊刪咗",
+      "hyp": "即係畀騰訊刪咗",
+      "cer": 0.14285714285714285,
+      "source": "commonvoice16.1_mirror",
+      "sec": 3.8520625
+    },
+    {
+      "ref": "香港政府近年有唔少次喺市民反對嘅聲音下,拆除古蹟或者迫遷村落嘅原居民",
+      "hyp": "香港政府近年有唔少次喺市民反對嘅聲音下拆除古蹟或者逼遷村落嘅原居民",
+      "cer": 0.030303030303030304,
+      "source": "commonvoice16.1_mirror",
+      "sec": 9.2640625
+    },
+    {
+      "ref": "船上點打老虎呢",
+      "hyp": "善祥點打老虎呢",
+      "cer": 0.2857142857142857,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.2480625
+    },
+    {
+      "ref": "是夕陽中的新娘",
+      "hyp": "是夕陽中的新娘",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.9160625
+    },
+    {
+      "ref": "亦都衝破各類使用範域",
+      "hyp": "亦都衝破各類使用範圍",
+      "cer": 0.1,
+      "source": "commonvoice16.1_mirror",
+      "sec": 4.6080625
+    },
+    {
+      "ref": "幸運的一天",
+      "hyp": "幸運的一天",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.92575
+    },
+    {
+      "ref": "幫手睇下唔啱嘅寫法",
+      "hyp": "幫手睇下唔啱嘅寫法",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.9880625
+    },
+    {
+      "ref": "為道路網的策劃、設計、建築及保養工程,提供高質素的技術支援",
+      "hyp": "為道路網的策劃、設計、建築及保養工程提供高質素的技術支援",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 9.54
+    },
+    {
+      "ref": "學校正話打電話嚟",
+      "hyp": "學校正話打電話嚟",
+      "cer": 0.0,
+      "source": "commonvoice16.1_mirror",
+      "sec": 2.976
+    },
+    {
+      "ref": "十幾年前試過新年前幾日搏殺做嘢直踩冇乜瞓過",
+      "hyp": "十幾年前試過生年前幾日博殺做嘢直踩冇乜瞓過",
+      "cer": 0.09523809523809523,
+      "source": "commonvoice16.1_mirror",
+      "sec": 5.976
+    }
+  ]
+}
