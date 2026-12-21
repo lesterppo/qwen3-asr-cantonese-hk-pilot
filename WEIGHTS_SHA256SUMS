@@ -1,0 +1,5 @@
+bd07ef95e99578267e1e7b9817d3e7285eb07ac0ba9b08fd571dbdcf67c33ca6  gguf/Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q4_K_M.gguf
+285fd1e99d56ae17f1be81dd6a87ef9958312766b4a63b163eddb0a53a182adc  gguf/Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q6_K.gguf
+20e88c8176d4ff7493d4aef0e957de616e66bc53651edd2ea85fa48f9a96557b  gguf/Qwen3-ASR-0.6B-Cantonese-HK-pilot.Q8_0.gguf
+4b2408385256e827e4dbd54f080cd6570e094bea87cd6f392d32c6f2699503d3  gguf/Qwen3-ASR-0.6B-Cantonese-HK-pilot.mmproj-Q8_0.gguf
+7cff4bbfed241f85a22f81f684384ee639c51b5bda59135bc2918dd0a16455ea  model.safetensors
