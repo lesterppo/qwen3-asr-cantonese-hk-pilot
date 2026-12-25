@@ -8,6 +8,8 @@ end-to-end answer: yes — full-parameter fine-tune of
 trained, evaluated, packaged (BF16 + GGUF) and verified, with the
 training code and honest results.
 
+**Weights:** [`lesterppo/Qwen3-ASR-0.6B-Cantonese-HK-pilot`](https://huggingface.co/lesterppo/Qwen3-ASR-0.6B-Cantonese-HK-pilot) on Hugging Face (BF16 + GGUF).
+
 This is a small, honestly-scoped pilot. It is **not affiliated with
 Koelony**; their
 [`koelony/Qwen3-ASR-0.6B-Cantonese-HK`](https://huggingface.co/koelony/Qwen3-ASR-0.6B-Cantonese-HK)
@@ -47,11 +49,14 @@ Raw per-clip results: [`results/`](results/). Full run reports:
 - **Silence hallucination:** pair inference with a VAD/energy gate.
 - Hotword/context biasing was not trained.
 
-## Weights status
+## Weights
 
 Weights are **not in this git repo** (BF16 1.876 GB + GGUF ~2.1 GB
-exceed GitHub limits). A Hugging Face release is pending; until then
-the exact artifacts are identified by SHA-256 in
+exceed GitHub limits). They are published on Hugging Face:
+[**`lesterppo/Qwen3-ASR-0.6B-Cantonese-HK-pilot`**](https://huggingface.co/lesterppo/Qwen3-ASR-0.6B-Cantonese-HK-pilot)
+— BF16 safetensors for `from_pretrained`, GGUF Q8_0 / Q6_K / Q4_K_M +
+mmproj-Q8_0 under `gguf/` for llama.cpp, with the model card and usage
+examples there. The exact artifacts are identified by SHA-256 in
 [`WEIGHTS_SHA256SUMS`](WEIGHTS_SHA256SUMS):
 
 - BF16 `model.safetensors` (612 tensors, `thinker.` key prefix):
@@ -60,7 +65,7 @@ the exact artifacts are identified by SHA-256 in
   identical to BF16 on a 5-clip spot-check, Q6_K 4/5, Q4_K_M converted
   but not transcription-tested).
 
-The intended HF model card is [`MODEL_CARD.md`](MODEL_CARD.md).
+The HF model card is also kept here as [`MODEL_CARD.md`](MODEL_CARD.md).
 
 ## Training summary
 
